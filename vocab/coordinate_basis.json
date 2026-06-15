@@ -1,0 +1,11 @@
+{
+  "name": "coordinate_basis",
+  "values": [
+    {"id": "original", "label": "Original", "description": "Coordinates were present in the original source."},
+    {"id": "joined", "label": "Joined", "description": "Coordinates were joined from another table."},
+    {"id": "inferred", "label": "Inferred", "description": "Coordinates were inferred from indirect evidence."},
+    {"id": "representative", "label": "Representative", "description": "Coordinates represent an area rather than an exact point."},
+    {"id": "geocoded", "label": "Geocoded", "description": "Coordinates were produced through geocoding."},
+    {"id": "approximate", "label": "Approximate", "description": "Coordinates are approximate."}
+  ]
+}

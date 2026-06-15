@@ -1,0 +1,13 @@
+{
+  "name": "place_type",
+  "values": [
+    {"id": "survey_site", "label": "Survey site", "description": "Location of survey or documentation."},
+    {"id": "speaker_origin", "label": "Speaker origin", "description": "Origin of a speaker or consultant."},
+    {"id": "residence", "label": "Residence", "description": "Residence location."},
+    {"id": "seasonal_residence", "label": "Seasonal residence", "description": "Seasonal residence location."},
+    {"id": "representative_point", "label": "Representative point", "description": "Representative point for a broader area."},
+    {"id": "artifact_site", "label": "Artifact site", "description": "Site associated with an artifact."},
+    {"id": "publication_place", "label": "Publication place", "description": "Place associated with publication."},
+    {"id": "joined_language_location", "label": "Joined language location", "description": "Location joined from a language table or reference."}
+  ]
+}

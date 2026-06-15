@@ -1,0 +1,13 @@
+dataset_id: DATASET-EX-0001
+dataset_name: kikusawa_fiji_fish_example
+title: Synthetic Fiji Fish Names Example
+owner: Example Dataset Owner
+data_manager: Example Data Manager
+date_received: 2026-06-15
+version: v01
+status: active
+format: CSV
+source_basis: Synthetic data created for governance workflow demonstration
+system_destination: CLDF export pilot
+quality_notes: Synthetic records only; not suitable for research interpretation
+access_level: project_internal

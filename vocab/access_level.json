@@ -1,0 +1,10 @@
+{
+  "name": "access_level",
+  "values": [
+    {"id": "public", "label": "Public", "description": "Can be shared outside the project."},
+    {"id": "project_internal", "label": "Project internal", "description": "Usable within project members only."},
+    {"id": "restricted", "label": "Restricted", "description": "Requires permission from owner or project leadership."},
+    {"id": "embargoed", "label": "Embargoed", "description": "Not shareable until a defined condition or date."},
+    {"id": "permission_required", "label": "Permission required", "description": "Requires external, community, institutional, or rights-holder permission."}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "time_attribute",
+  "values": [
+    {"id": "exact", "label": "Exact", "description": "Exact date or year."},
+    {"id": "within", "label": "Within", "description": "Event or documentation occurred within a range."},
+    {"id": "circa", "label": "Circa", "description": "Approximate around the stated date."},
+    {"id": "before", "label": "Before", "description": "Before the stated date."},
+    {"id": "after", "label": "After", "description": "After the stated date."},
+    {"id": "inferred", "label": "Inferred", "description": "Inferred from indirect evidence."},
+    {"id": "disputed", "label": "Disputed", "description": "Conflicting or uncertain interpretation."},
+    {"id": "proxy", "label": "Proxy", "description": "Proxy value, often for visualization only."}
+  ]
+}

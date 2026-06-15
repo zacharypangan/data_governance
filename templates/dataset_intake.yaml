@@ -1,0 +1,13 @@
+dataset_id: DATASET-0000
+dataset_name: short_stable_name
+title: Human-readable dataset title
+owner: Responsible researcher
+data_manager: Data manager name
+date_received: YYYY-MM-DD
+version: v01
+status: received
+format: CSV
+source_basis: Source, publication, map, fieldwork, archive, or repository basis
+system_destination: Phan platform, QGIS, repository, archive, or analysis workflow
+quality_notes: Known risks, missing fields, or provisional choices
+access_level: project_internal

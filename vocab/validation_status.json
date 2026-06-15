@@ -1,0 +1,10 @@
+{
+  "name": "validation_status",
+  "values": [
+    {"id": "unchecked", "label": "Unchecked", "description": "Not yet reviewed."},
+    {"id": "checked", "label": "Checked", "description": "Reviewed for basic correctness."},
+    {"id": "approved", "label": "Approved", "description": "Approved by responsible reviewer."},
+    {"id": "provisional", "label": "Provisional", "description": "Accepted for limited use with visible caveats."},
+    {"id": "failed", "label": "Failed", "description": "Did not pass review."}
+  ]
+}

@@ -1,0 +1,37 @@
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.env
+.env.*
+.venv/
+venv/
+
+# Local research data and pilot packages stay private by default.
+data/*
+!data/README.md
+
+# Local scratch/export products.
+tmp/
+local/
+exports/
+*.log
+*.tmp
+*.bak
+
+# Large or sensitive generated outputs should be stored outside Git unless
+# explicitly approved for release.
+*.mp4
+*.mov
+*.avi
+*.tif
+*.tiff
+*.zip
+*.tar
+*.tar.gz

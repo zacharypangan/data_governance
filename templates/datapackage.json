@@ -1,0 +1,30 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "short_stable_name",
+  "title": "Human-readable dataset title",
+  "version": "0.1.0",
+  "created": "YYYY-MM-DDT00:00:00Z",
+  "contributors": [
+    {
+      "title": "Responsible researcher",
+      "roles": ["creator"]
+    },
+    {
+      "title": "Data manager",
+      "roles": ["dataCurator"]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Source, publication, map, fieldwork, archive, or repository basis"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cleaned_data",
+      "path": "../working/cleaned_file.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

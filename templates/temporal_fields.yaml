@@ -1,0 +1,12 @@
+records:
+  - time_id: TIME-0000
+    linked_record_id: RECORD-0000
+    time_type: documented
+    time_label: Human-readable time expression
+    time_start: YYYY
+    time_end: YYYY
+    time_attribute: within
+    time_source: Source for the time value
+    time_basis: original source
+    confidence: provisional
+    notes: Explanation of ambiguity or transformation

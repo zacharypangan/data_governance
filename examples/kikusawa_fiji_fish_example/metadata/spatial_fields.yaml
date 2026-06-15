@@ -1,0 +1,23 @@
+records:
+  - place_id: PLACE-EX-0001
+    linked_record_id: LANG-EX-001
+    place_type: joined_language_location
+    geometry_type: point
+    latitude: -18.1000
+    longitude: 178.4000
+    place_label: Nakoro example point
+    place_source: Synthetic language table
+    coordinate_basis: joined
+    certainty: provisional
+    notes: Demonstrates joined language location.
+  - place_id: PLACE-EX-0002
+    linked_record_id: LANG-EX-002
+    place_type: joined_language_location
+    geometry_type: point
+    latitude: -19.8000
+    longitude: -178.2000
+    place_label: Vatoa example point
+    place_source: Synthetic language table
+    coordinate_basis: joined
+    certainty: provisional
+    notes: Demonstrates joined language location.

@@ -1,0 +1,3 @@
+form_id,language_id,language_name,parameter_id,form,source_record_id
+FORM-EX-001,LANG-EX-001,Nakoro,CONCEPT-EX-FISH-DARK,ika loa,RAW-EX-001
+FORM-EX-002,LANG-EX-002,Vatoa,CONCEPT-EX-FISH-LIGHT,ika vula,RAW-EX-002

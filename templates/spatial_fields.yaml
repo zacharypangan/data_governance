@@ -1,0 +1,12 @@
+records:
+  - place_id: PLACE-0000
+    linked_record_id: RECORD-0000
+    place_type: joined_language_location
+    geometry_type: point
+    latitude: ""
+    longitude: ""
+    place_label: Human-readable place label
+    place_source: Source or joined table
+    coordinate_basis: joined
+    certainty: provisional
+    notes: Clarify role and limitations of this location

@@ -1,0 +1,16 @@
+{
+  "name": "dataset_status",
+  "values": [
+    {"id": "received", "label": "Received", "description": "File received but not checked."},
+    {"id": "registered", "label": "Registered", "description": "Dataset intake metadata is complete."},
+    {"id": "in_review", "label": "In review", "description": "Being checked by data manager or dataset owner."},
+    {"id": "needs_clarification", "label": "Needs clarification", "description": "Researcher input is required before use."},
+    {"id": "cleaned", "label": "Cleaned", "description": "Basic cleaning is complete."},
+    {"id": "converted", "label": "Converted", "description": "Converted to a target format such as CLDF, GeoJSON, or CSV."},
+    {"id": "imported", "label": "Imported", "description": "Loaded into a project system."},
+    {"id": "provisional", "label": "Provisional", "description": "Usable with visible limitations."},
+    {"id": "active", "label": "Active", "description": "Current recommended version."},
+    {"id": "deprecated", "label": "Deprecated", "description": "Replaced by newer version but preserved."},
+    {"id": "archived", "label": "Archived", "description": "Preserved for long-term reference or release."}
+  ]
+}

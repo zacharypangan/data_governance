@@ -1,0 +1,13 @@
+{
+  "name": "time_type",
+  "values": [
+    {"id": "documented", "label": "Documented", "description": "Time of documentation or source coverage."},
+    {"id": "collected", "label": "Collected", "description": "Time of collection."},
+    {"id": "published", "label": "Published", "description": "Time of publication."},
+    {"id": "estimated", "label": "Estimated", "description": "Estimated absolute or relative time."},
+    {"id": "reconstructed", "label": "Reconstructed", "description": "Reconstructed historical time."},
+    {"id": "period", "label": "Period", "description": "Named period such as Meiji."},
+    {"id": "relative", "label": "Relative", "description": "Relative sequence with no absolute date required."},
+    {"id": "visualization", "label": "Visualization", "description": "Proxy time used for display or animation."}
+  ]
+}

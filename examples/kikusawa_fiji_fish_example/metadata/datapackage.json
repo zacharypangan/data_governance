@@ -1,0 +1,48 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "kikusawa_fiji_fish_example",
+  "title": "Synthetic Fiji Fish Names Example",
+  "version": "0.1.0",
+  "created": "2026-06-15T00:00:00Z",
+  "contributors": [
+    {
+      "title": "Example Dataset Owner",
+      "roles": ["creator"]
+    },
+    {
+      "title": "Example Data Manager",
+      "roles": ["dataCurator"]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Synthetic data created for governance workflow demonstration"
+    }
+  ],
+  "resources": [
+    {
+      "name": "raw_sample",
+      "path": "../raw/original_fish_names_sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cleaned_sample",
+      "path": "../working/cleaned_fish_names_sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cldf_forms",
+      "path": "../derived/cldf_forms.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cldf_languages",
+      "path": "../derived/cldf_languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
