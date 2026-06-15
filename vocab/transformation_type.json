@@ -1,6 +1,7 @@
 {
   "name": "transformation_type",
   "values": [
+    {"id": "intake", "label": "Intake", "description": "Capturing or copying a submitted source file into a governed package."},
     {"id": "conversion", "label": "Conversion", "description": "Format or schema conversion."},
     {"id": "join", "label": "Join", "description": "Joining records from multiple sources."},
     {"id": "cleaning", "label": "Cleaning", "description": "Cleaning, normalization, or correction."},

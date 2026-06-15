@@ -33,6 +33,7 @@ REQUIRED_INTAKE_FIELDS = (
     "quality_notes",
     "access_level",
 )
+ALLOWED_APPLICABILITY = {"present", "none", "needs_review"}
 
 
 def main(argv: list[str]) -> int:
@@ -204,9 +205,13 @@ def check_intake(intake: dict[str, Any], vocabs: dict[str, set[str]], errors: li
 
 
 def check_temporal(temporal: dict[str, Any], vocabs: dict[str, set[str]], errors: list[str]) -> None:
+    applicability = str(temporal.get("applicability", "present")).strip() or "present"
+    check_applicability("temporal_fields.yaml", applicability, errors)
+
     records = temporal.get("records", [])
     if not isinstance(records, list) or not records:
-        errors.append("temporal_fields.yaml must contain at least one record under records.")
+        if applicability == "present":
+            errors.append("temporal_fields.yaml must contain at least one record when applicability is present.")
         return
 
     for index, record in enumerate(records, start=1):
@@ -233,9 +238,13 @@ def check_temporal(temporal: dict[str, Any], vocabs: dict[str, set[str]], errors
 
 
 def check_spatial(spatial: dict[str, Any], vocabs: dict[str, set[str]], errors: list[str]) -> None:
+    applicability = str(spatial.get("applicability", "present")).strip() or "present"
+    check_applicability("spatial_fields.yaml", applicability, errors)
+
     records = spatial.get("records", [])
     if not isinstance(records, list) or not records:
-        errors.append("spatial_fields.yaml must contain at least one record under records.")
+        if applicability == "present":
+            errors.append("spatial_fields.yaml must contain at least one record when applicability is present.")
         return
 
     for index, record in enumerate(records, start=1):
@@ -337,6 +346,12 @@ def check_vocab_value(
     if allowed and value not in allowed:
         allowed_text = ", ".join(sorted(allowed))
         errors.append(f"{source} has invalid {field}: {value}. Allowed: {allowed_text}")
+
+
+def check_applicability(source: str, value: str, errors: list[str]) -> None:
+    if value not in ALLOWED_APPLICABILITY:
+        allowed_text = ", ".join(sorted(ALLOWED_APPLICABILITY))
+        errors.append(f"{source} has invalid applicability: {value}. Allowed: {allowed_text}")
 
 
 def report(errors: list[str], warnings: list[str]) -> int:

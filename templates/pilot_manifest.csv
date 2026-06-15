@@ -1,0 +1,2 @@
+pilot_id,pilot_name,local_package_path,source_files,owner,data_manager,status,access_level,expected_destination,validation_status,notes
+PILOT-0001,example_pilot,data/pilots/example_pilot,raw_file.xlsx,Dataset owner,Data manager,in_review,project_internal,QGIS or CLDF,unchecked,Describe known risks or next action

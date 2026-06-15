@@ -32,6 +32,12 @@ For local pilot data, run:
 python3 scripts/validate_package.py data/<dataset_name>
 ```
 
+## Phase 2 Pilot Workflow
+
+Phase 2 pilot packages should live under ignored local paths such as `data/pilots/<pilot_name>/`. Use `docs/phase_2_pilot_protocol.md` for the package checklist, and keep real raw files out of Git.
+
+Current local pilot status is summarized in `docs/phase_2_pilot_status.md`.
+
 ## Package Convention
 
 Each governed dataset package should use this structure:
