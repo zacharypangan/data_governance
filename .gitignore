@@ -21,6 +21,7 @@ data/*
 tmp/
 local/
 exports/
+registry/generated/
 *.log
 *.tmp
 *.bak

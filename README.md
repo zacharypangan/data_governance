@@ -38,6 +38,16 @@ Phase 2 pilot packages should live under ignored local paths such as `data/pilot
 
 Current local pilot status is summarized in `docs/phase_2_pilot_status.md`.
 
+## Phase 3 Registry Prototype
+
+Build a searchable local registry and static dashboard with:
+
+```bash
+python3 scripts/build_registry.py
+```
+
+The generated CSV, SQLite database, and HTML dashboard are written to ignored local files under `registry/generated/`. See `docs/phase_3_registry_dashboard.md`.
+
 ## Package Convention
 
 Each governed dataset package should use this structure:
